@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Postgraduate College (UI) — Unofficial Replica</title>
+  <meta name="description" content="A clean, responsive HTML + CSS replica of the UI Postgraduate College homepage layout. Replace placeholder text and images with real content."/>
+  <link rel="stylesheet" href="styless.css">
+</head>
+<body>
+  <!-- ===== Topbar ===== -->
+  <div class="topbar">
+    <div class="container row">
+      <div class="contacts">
+        <span>📞 +234 907 1871 740 <span class="muted">(9AM – 4PM)</span></span>
+        <span>✉️ pgcollegeuiinformationdesk@gmail.com</span>
+        <span>✉️ informationdesk@pgcollege.ui.edu.ng</span>
+      </div>
+      <div class="social" aria-label="social links">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="X">x</a>
+        <a href="#" aria-label="Instagram">ig</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Header / Nav ===== -->
+  <header>
+    <div class="container nav-wrap">
+      <a class="brand" href="#" aria-label="Home">
+        <img src="/images/logo.png" alt="">
+        <div class="title">
+          <div class="brand-line-1">The Postgraduate College</div>
+          <div class="brand-line-2">University of Ibadan (Unofficial Template)</div>
+        </div>
+      </a>
+
+      <label for="nav-toggle" class="hamburger" aria-label="Toggle navigation" role="button" tabindex="0">
+        <span></span><span></span><span></span>
+      </label>
+      <input id="nav-toggle" type="checkbox" aria-hidden="true"/>
+
+      <ul class="menu" role="menubar">
+        <li>
+          <a href="#academics" role="menuitem">Academics ▾</a>
+          <div class="dropdown">
+            <a href="#why">Why UI Postgraduate College</a>
+            <a href="#research">Research Areas</a>
+            <a href="#programmes">Programmes</a>
+            <a href="#fees">Fees &amp; Funding</a>
+            <a href="#admissions">Admissions</a>
+          </div>
+        </li>
+        <li>
+          <a href="#e-portal" role="menuitem">E‑Portal ▾</a>
+          <div class="dropdown">
+            <a href="#">Admissions / Application</a>
+            <a href="#">Student Portal</a>
+          </div>
+        </li>
+        <li><a href="#intl" role="menuitem">International Students</a></li>
+        <li>
+          <a href="#publications" role="menuitem">Publications ▾</a>
+          <div class="dropdown">
+            <a href="#">Repository</a>
+            <a href="#">Compendium of Abstract</a>
+            <a href="#">Student Handbook</a>
+            <a href="#">UI manual of writing style</a>
+          </div>
+        </li>
+        <li>
+          <a href="#payments" role="menuitem">Payments ▾</a>
+          <div class="dropdown">
+            <a href="#">Fee Schedule</a>
+            <a href="#">Fee Schedule (International)</a>
+            <a href="#">Sundry Payment</a>
+          </div>
+        </li>
+        <li>
+          <a href="#about" role="menuitem">About Us ▾</a>
+          <div class="dropdown">
+            <a href="#">The Postgraduate College</a>
+            <a href="#">Sectional Heads</a>
+            <a href="#">Contact Us</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="home" aria-label="Hero">
+    <div class="container wrap">
+      <span class="chip">Welcome to the Premier University</span>
+      <h1>The Postgraduate College — University of Ibadan</h1>
+      <p>Clean, responsive template inspired by the official homepage. Replace this copy, images, and links with your real content and portals.</p>
+      <div class="cta">
+        <a class="btn" href="#admissions">Admissions / Application</a>
+        <a class="btn outline" href="#student-portal">Student Portal</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Provost's Speech / About ===== -->
+  <section id="about">
+    <div class="container">
+      <div class="section-title">
+        <h2>Provost's Speech</h2>
+        <span class="muted">Excerpt • <span class="kbd">About → Welcome</span></span>
+      </div>
+      <div class="split">
+        <article class="panel">
+          <p class="muted">Replace this placeholder with your official message. Keep paragraphs short for on‑screen readability.</p>
+          <p>“We welcome you to our vibrant community of scholars. Our College admits outstanding candidates and supports transformative research that impacts society.”</p>
+          <p>The University fosters collaboration, mentorship, and excellence. Explore our programmes, funding opportunities, and research hubs. We wish you a fulfilling journey here.</p>
+          <p><strong>— Provost</strong></p>
+        </article>
+        <aside class="panel">
+          <h3>Discover More</h3>
+          <div class="quick-links">
+            <div class="ql">
+              <div class="icon">🎓</div>
+              <div>
+                <h4>Admissions / Application</h4>
+                <p class="muted">Start your application or resume a saved one.</p>
+              </div>
+              <a class="btn" href="#admissions">Open portal</a>
+            </div>
+            <div class="ql">
+              <div class="icon">🧾</div>
+              <div>
+                <h4>Transcripts</h4>
+                <p class="muted">Request official academic transcripts online.</p>
+              </div>
+              <a class="btn" href="#transcripts">Request</a>
+            </div>
+            <div class="ql">
+              <div class="icon">🧑‍🎓</div>
+              <div>
+                <h4>Student Portal</h4>
+                <p class="muted">Course registration, results, and profile.</p>
+              </div>
+              <a class="btn" href="#student-portal">Go to portal</a>
+            </div>
+            <div class="ql">
+              <div class="icon">📊</div>
+              <div>
+                <h4>CGPA &amp; Departmental Portals</h4>
+                <p class="muted">Tools and dashboards for departments and students.</p>
+              </div>
+              <a class="btn" href="#dept">Open</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Flagship Programmes ===== -->
+  <section id="programmes" class="soft-bg">
+    <div class="container">
+      <div class="section-title">
+        <h2>Flagship Programmes</h2>
+        <a class="btn outline" href="#all-programmes">View All</a>
+      </div>
+      <div class="cards">
+        <!-- Repeat .card blocks for each programme -->
+        <article class="card">
+          <div class="cover" style="background-image:url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3?q=80&w=1200&auto=format&fit=crop')"></div>
+          <div class="body">
+            <h3>Epidemiology &amp; Medical Statistics</h3>
+            <p>Study patterns and causes of health and disease in populations; master biostatistics and public health analytics.</p>
+          </div>
+          <div class="actions"><a class="btn outline" href="#">Read more</a></div>
+        </article>
+        <article class="card">
+          <div class="cover" style="background-image:url('https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop')"></div>
+          <div class="body">
+            <h3>Mineral, Petroleum, Energy Economics &amp; Law</h3>
+            <p>Interdisciplinary training across energy markets, policy, and legal frameworks.</p>
+          </div>
+          <div class="actions"><a class="btn outline" href="#">Read more</a></div>
+        </article>
+        <article class="card">
+          <div class="cover" style="background-image:url('https://images.unsplash.com/photo-1523246122040-1b4aee6a5853?q=80&w=1200&auto=format&fit=crop')"></div>
+          <div class="body">
+            <h3>Public Policy</h3>
+            <p>Analyze, formulate, and evaluate public policies with strong quantitative and contextual grounding.</p>
+          </div>
+          <div class="actions"><a class="btn outline" href="#">Read more</a></div>
+        </article>
+        <article class="card">
+          <div class="cover" style="background-image:url('https://images.unsplash.com/photo-1584036561584-b03c19da874c?q=80&w=1200&auto=format&fit=crop')"></div>
+          <div class="body">
+            <h3>Virology</h3>
+            <p>Explore viral evolution, pathogenesis, immunity, and translational research.</p>
+          </div>
+          <div class="actions"><a class="btn outline" href="#">Read more</a></div>
+        </article>
+        <article class="card">
+          <div class="cover" style="background-image:url('https://images.unsplash.com/photo-1518779578993-ec3579fee39f?q=80&w=1200&auto=format&fit=crop')"></div>
+          <div class="body">
+            <h3>Energy Technology Management</h3>
+            <p>Lead sustainable energy systems with engineering, economics, and management expertise.</p>
+          </div>
+          <div class="actions"><a class="btn outline" href="#">Read more</a></div>
+        </article>
+        <article class="card">
+          <div class="cover" style="background-image:url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=1200&auto=format&fit=crop')"></div>
+          <div class="body">
+            <h3>Sustainability Studies</h3>
+            <p>Address environmental, social, and economic challenges through interdisciplinary methods.</p>
+          </div>
+          <div class="actions"><a class="btn outline" href="#">Read more</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact / Locate / Social ===== -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-title">
+        <h2>Get in touch</h2>
+        <span class="muted">We usually respond during business hours</span>
+      </div>
+      <div class="cols">
+        <div>
+          <h3>Contact us</h3>
+          <p>📞 +234 907 1871 740 <span class="muted">(9AM – 4PM)</span></p>
+          <p>✉️ pgcollegeuiinformationdesk@gmail.com</p>
+          <p>✉️ informationdesk@pgcollege.ui.edu.ng</p>
+        </div>
+        <div>
+          <h3>Locate us</h3>
+          <p>The Postgraduate College, University of Ibadan, Ibadan, Nigeria.</p>
+          <p><a class="btn outline" href="#map">Open on Maps</a></p>
+        </div>
+        <div>
+          <h3>Social media</h3>
+          <p>
+            <a class="btn outline" href="#">Facebook</a>
+            <a class="btn outline" href="#" style="margin-left:.5rem">X</a>
+            <a class="btn outline" href="#" style="margin-left:.5rem">Instagram</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="foot">
+    <div class="container">
+      <div class="foot-row">
+        <span>© 2025 Postgraduate College — Unofficial Template</span>
+        <span class="muted">Built with plain HTML &amp; CSS</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
